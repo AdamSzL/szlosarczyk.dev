@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Szlósarczyk, Android developer</title>
+<meta name="description" content="Android developer in Kraków, Poland. I build apps with Kotlin and Jetpack Compose, among them Sidespot, a rep counter that watches your form.">
+<link rel="canonical" href="https://www.szlosarczyk.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.szlosarczyk.dev/">
+<meta property="og:title" content="Adam Szlósarczyk, Android developer">
+<meta property="og:description" content="I build apps with Kotlin and Jetpack Compose, among them Sidespot, a rep counter that watches your form.">
+<meta property="og:image" content="https://www.szlosarczyk.dev/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#484c6b">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/google-sans-flex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1>Adam Szlósarczyk</h1>
+      <p class="lead">I’m an Android developer in Kraków. I build apps with Kotlin and Jetpack Compose, lately ones that understand what the camera sees.</p>
+      <ul class="links">
+        <li><a href="mailto:adam.szlosarczyk.it@gmail.com">Email</a></li>
+        <li><a href="https://github.com/AdamSzL">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/adam-szl%C3%B3sarczyk-34891025b/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <img class="portrait" src="/assets/adam.webp" width="1100" height="1100" alt="Adam Szlósarczyk">
+  </div>
+</header>
+<main>
+  <section class="wrap sidespot" aria-labelledby="sidespot">
+    <div>
+      <h2 id="sidespot"><img src="/assets/sidespot-icon.svg" alt="" width="48" height="48">Sidespot</h2>
+      <p class="about">Prop your phone up and train. Sidespot watches from the side, counts your squats and push-ups out loud, times your planks and tells you to go deeper while you can still fix the rep. It’s my own app, public on Google Play since December 2026.</p>
+      <div class="get">
+        <a href="https://play.google.com/store/apps/details?id=app.sidespot&amp;hl=en"><img src="/assets/google-play-en.png" width="188" height="56" alt="Get it on Google Play"></a>
+        <a href="https://sidespot.app">sidespot.app</a>
+      </div>
+      <dl>
+        <div>
+          <dt>It counts hips, not knees</dt>
+          <dd>Lifting one knee bends it as far as a squat does, so the knee angle miscounts. The app measures how far your hips drop, in lengths of your own thigh.</dd>
+        </div>
+        <div>
+          <dt>Tests replay real sets</dt>
+          <dd>89 recordings, stored as body positions instead of video, run through the same code as the app. Thresholds come from them, not from guesses.</dd>
+        </div>
+        <div>
+          <dt>The picture never leaves the phone</dt>
+          <dd>MediaPipe finds 33 points on the body in each frame, on the device. Everything after that is hand-written geometry, so every count can be explained.</dd>
+        </div>
+      </dl>
+      <p class="stack">Kotlin, Jetpack Compose, Material 3 Expressive, Navigation 3, CameraX, MediaPipe, Room, Hilt, Coroutines</p>
+    </div>
+    <img class="phone" src="/assets/sidespot-squat.webp" width="720" height="1603" alt="Sidespot counting a squat: a skeleton drawn over a person at the bottom of a squat, with the count at 6.">
+  </section>
+
+  <section class="vidi" aria-labelledby="vidi">
+    <div class="wrap">
+      <h2 id="vidi">Vidi</h2>
+      <p class="about">My engineering thesis: an app that tells blind and visually impaired people what is around them, through speech, sound and vibration. All of it runs on the phone.</p>
+      <ul class="modes">
+        <li>
+          <img src="/assets/vidi-explore.webp" width="640" height="1031" loading="lazy" alt="Vidi outlining a chair and a laptop, and saying that the laptop is on the right.">
+          <h3>Explore</h3>
+          <p>Says what is in the room and on which side.</p>
+        </li>
+        <li>
+          <img src="/assets/vidi-reader.webp" width="640" height="1031" loading="lazy" alt="Vidi outlining the text on a box of tea and reading it aloud.">
+          <h3>Reader</h3>
+          <p>Reads labels and signs, each in its own language.</p>
+        </li>
+        <li>
+          <img src="/assets/vidi-identify.webp" width="640" height="1031" loading="lazy" alt="Vidi identifying a red bell pepper.">
+          <h3>Identify</h3>
+          <p>Names groceries, using a network I trained.</p>
+        </li>
+      </ul>
+      <p class="finding">I trained and compared five small neural networks for Identify. The best one takes 2.8&nbsp;ms per image and gets 75% of the test set right, but on my own photos all five fell to between 22% and 40%. So the app names a product only when a second model, Gemini Nano, agrees.</p>
+      <p class="stack">Kotlin, Jetpack Compose, CameraX, LiteRT, ML Kit, Gemini Nano, Keras</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="smaller">
+    <h2 id="smaller">Smaller apps, with source</h2>
+    <ul class="apps">
+      <li>
+        <h3><a href="https://github.com/AdamSzL/compose-esp32-dht22-ble-weather">BLE weather sensor</a></h3>
+        <p>Finds an ESP32 board over Bluetooth Low Energy and shows its temperature and humidity live.</p>
+        <span>2025</span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/AdamSzL/compose-weather-app">Weather</a></h3>
+        <p>Forecasts for places you pick on a map, on tiles you can rearrange. Built with Koin, Ktor and Room.</p>
+        <span>2025</span>
+      </li>
+      <li>
+        <h3><a href="https://github.com/AdamSzL/CurrencyConverterApp">Currency converter</a></h3>
+        <p>Exchange rates, historical charts and a watchlist that notifies you. Works on phones, foldables and tablets.</p>
+        <span>2024</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="wrap me" aria-labelledby="me">
+    <h2 id="me">About me</h2>
+    <div>
+      <p>I work as a Junior Android Developer at <a href="https://schibsted-vend.pl">Schibsted &amp; Vend Polska</a> and study Computer Science and Intelligent Systems at AGH University, both in Kraków. I expect to graduate in 2027.</p>
+      <p>I started on Android with Java and Views, and moved to Kotlin and Compose. I speak Polish and English.</p>
+      <p>I have also competed in international World of Tanks tournaments, including three LAN events in China. My results are on <a href="https://liquipedia.net/worldoftanks/Panzfury">Liquipedia</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="mailto:adam.szlosarczyk.it@gmail.com">adam.szlosarczyk.it@gmail.com</a>
+  <a href="https://github.com/AdamSzL">GitHub</a>
+  <a href="https://www.linkedin.com/in/adam-szl%C3%B3sarczyk-34891025b/">LinkedIn</a>
+</footer>
+</body>
+</html>
